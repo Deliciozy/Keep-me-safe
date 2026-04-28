@@ -1,0 +1,39 @@
+# Step 1
+open new terminal
+
+# Step2
+# Type this code on terminal
+source venv/bin/activate
+
+# Step3
+check is show venv on terminal
+# Need to same as this
+(venv) (base) jinjayeon@jinjayeondeMacBook-Pro keep me safe UI % 
+
+# Step4
+python3 main.py
+
+# Step5
+open url on browser plz make sure you opoen dashboard.
+http://localhost:8000/dashboard
+
+
+
+
+# How to test esp demostrate
+# Step6  >>>>>important
+open new terminal
+
+
+# Step7
+# Type this code on terminal
+source venv/bin/activate
+
+# Step8
+check is show venv on terminal
+# Need to same as this
+(venv) (base) jinjayeon@jinjayeondeMacBook-Pro keep me safe UI % 
+
+
+# Step9
+python3 simulator.py
